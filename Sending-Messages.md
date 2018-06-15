@@ -12,6 +12,7 @@ Be sure to check out [Markdown and HTML reference for bots](https://core.telegra
 ```php
 $bot->sendMessage(12345678, "Here is some *bold*, _italics_, `code` and a ```code block``` 
                              using Markdown!", ['parse_mode'=>'markdown']);
+
 $bot->sendMessage(12345678, "<i>italics</i>\n<b>bold</b> etc", ['parse_mode'=>'html']); //using HTML
 ```
 When sending links, you may want to disable the link preview:
