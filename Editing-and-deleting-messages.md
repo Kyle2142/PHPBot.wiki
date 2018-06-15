@@ -2,7 +2,10 @@
 Lets start with messages to edit:
 ```php
 $text_msg = $bot->sendMessage(123, 'test'); //convenience function exists
-$media_msg = $bot->api->sendDocument(['chat_id'=>123, 'document'=>new CURLFile('./example.txt')]); //raw api
+$media_msg = $bot->api->sendDocument([ //raw api
+    'chat_id'=>123,
+    'document'=>new CURLFile('./example.txt')
+]); 
 ```
 
 You can change the text or [inline keyboard](https://core.telegram.org/bots#inline-keyboards-and-on-the-fly-updating) of a message, or the caption of a message with media:
