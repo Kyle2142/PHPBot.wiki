@@ -20,7 +20,7 @@ $bot->api->editMessageCaption([
 ```
 ## Deleting
 If we decide that we want to delete a message, there are a few points to note, taken from the [botAPI](https://core.telegram.org/bots/api#deletemessage):
-- A message can only be deleted if it was sent less than **48** hours ago. (this does not apply if the bot is an admin)
+- A message can only be deleted if it was sent less than **48** hours ago.
 - Bots can delete outgoing messages in groups and supergroups.
 - Bots granted _can_post_messages_ permissions can delete outgoing messages in channels.
 - If the bot is an administrator of a group, it can delete any message there.
