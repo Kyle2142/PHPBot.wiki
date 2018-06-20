@@ -11,7 +11,7 @@ Formatting can make your messages more fancy:
 Be sure to check out [Markdown and HTML reference for bots](https://core.telegram.org/bots/api#formatting-options)
 ```php
 $bot->sendMessage(12345678, "Here is some *bold*, _italics_, `code` and a ```code block``` 
-                             using Markdown!", ['parse_mode'=>'markdown']);
+                             using Markdown!"); //markdown is default
 
 $bot->sendMessage(12345678, "<i>italics</i>\n<b>bold</b> etc", ['parse_mode'=>'html']); //using HTML
 ```
