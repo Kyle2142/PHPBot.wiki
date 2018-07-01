@@ -6,3 +6,5 @@
 * [[Banning and unbanning users]]
 * [[Restricting users]]
 * [[Editing info]]
+== Misc ==
+* [[Webhook replies (quickAction)]]
