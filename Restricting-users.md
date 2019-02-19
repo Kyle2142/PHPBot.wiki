@@ -14,7 +14,7 @@ To have more fine-grained control, use `$bot->api->restrictChatMember(...)`:
 
 Example: stop user sending media for 9 days
 ```php
-$time = new DateTime()->getTimestamp(); //current unix time
+$time = (new DateTime())->getTimestamp(); //current unix time
 $time += 60*60*24*9; // add 60s*60m*24h*9 = 9 days to the current time
 $bot->api->restrictChatMember([
     'chat_id' => '@my_awesome_channel',
